@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Purple Bank</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">🏦 Indian Bank</div>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#accounts">Accounts</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Secure Banking for Your Future</h1>
+            <p>Fast, Safe and Smart Banking Solutions.</p>
+            <button onclick="showMessage()">Open Account</button>
+        </div>
+    </section>
+
+    <section id="services" class="services">
+        <h2>Our Services</h2>
+        <div class="service-container">
+            <div class="card">
+                <h3>💳 Credit Cards</h3>
+                <p>Exclusive rewards and cashback offers.</p>
+            </div>
+
+            <div class="card">
+                <h3>💰 Savings</h3>
+                <p>Grow your wealth with high interest rates.</p>
+            </div>
+
+            <div class="card">
+                <h3>📱 Mobile Banking</h3>
+                <p>Manage your money anytime, anywhere.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="accounts" class="accounts">
+        <h2>Account Summary</h2>
+
+        <div class="account-box">
+            <h3>Current Balance</h3>
+            <p id="balance">₹50,000</p>
+
+            <input type="number" id="amount" placeholder="Enter Amount">
+
+            <div class="btn-group">
+                <button onclick="deposit()">Deposit</button>
+                <button onclick="withdraw()">Withdraw</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Contact Us</h2>
+
+        <form>
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Message"></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2026 Purple Bank | Secure Banking Solutions</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
